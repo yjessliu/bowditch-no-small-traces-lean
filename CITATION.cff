@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Bowditch's conjecture on the no-small-trace stratum: a Lean formalisation of the core argument"
+authors:
+  - family-names: Liu
+    given-names: Jessica
+    affiliation: "CUNY Graduate Center"
+version: "1.0"
+date-released: 2026-12-07
+license: Apache-2.0
